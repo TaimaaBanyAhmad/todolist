@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate To-Do List</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <!-- Header: Title + Circle + Dark Mode -->
+    <div class="header-container">
+        <h1>To Do List</h1>
+        <div class="circle-container">
+            <svg width="100" height="100">
+                <circle cx="50" cy="50" r="45" stroke="#828dff" stroke-width="10" fill="none"/>
+                <circle id="progressCircle" cx="50" cy="50" r="45" stroke="#24feee" stroke-width="10" fill="none"
+                    stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round"/>
+            </svg>
+            <div class="circle-text" id="numbers">0 / 0</div>
+        </div>
+        <button id="toggleMode">🌙</button>
+    </div>
+
+    <div id="progressBarContainer">
+        <div id="progressBar">
+            <div id="progress"></div>
+        </div>
+    </div>
+
+    <form id="taskForm">
+        <input type="text" id="taskInput" placeholder="Write Your Task">
+        <button id="newTask" type="submit">+</button>
+    </form>
+
+    <ul id="Task-List" class="Task-List"></ul>
+
+    <div id="message" class="ai-message"></div>
+
+    <!-- Audio Pomodoro -->
+    <audio id="audio" src="https://www.soundjay.com/buttons/sounds/button-16.mp3"></audio>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.0/Sortable.min.js"></script>
+<script src="App.js"></script>
+</body>
+</html>
